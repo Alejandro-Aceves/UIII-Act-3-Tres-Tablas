@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>Borrar Instrumento</h3>
+<p>¿Desea eliminar el instrumento <strong>{{ instrumento.nombre }}</strong>?</p>
+<form method="post">
+  {% csrf_token %}
+  <button class="btn btn-danger" type="submit">Eliminar</button>
+  <a class="btn btn-secondary" href="{% url 'ver_instrumento' %}">Cancelar</a>
+</form>
+{% endblock %}

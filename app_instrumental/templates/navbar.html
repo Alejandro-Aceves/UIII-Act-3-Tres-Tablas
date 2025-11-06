@@ -1,0 +1,39 @@
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+    <div class="container">
+      <a class="navbar-brand" href="{% url 'inicio_instrumental' %}">Instrumental</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link" href="{% url 'inicio_instrumental' %}">Inicio</a></li>
+  
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="instrumentosDropdown" role="button" data-bs-toggle="dropdown">Instrumentos</a>
+            <ul class="dropdown-menu" aria-labelledby="instrumentosDropdown">
+              <li><a class="dropdown-item" href="{% url 'agregar_instrumento' %}">Agregar instrumento</a></li>
+              <li><a class="dropdown-item" href="{% url 'ver_instrumento' %}">Ver instrumento</a></li>
+              <li><a class="dropdown-item" href="#">Actualizar instrumento</a></li>
+              <li><a class="dropdown-item" href="#">Borrar instrumento</a></li>
+            </ul>
+          </li>
+  
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="ventasDropdown" role="button" data-bs-toggle="dropdown">Ventas</a>
+            <ul class="dropdown-menu" aria-labelledby="ventasDropdown">
+              <li><a class="dropdown-item" href="#">Agregar venta</a></li>
+              <li><a class="dropdown-item" href="#">Ver venta</a></li>
+            </ul>
+          </li>
+  
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="detalleDropdown" role="button" data-bs-toggle="dropdown">Detalle_venta</a>
+            <ul class="dropdown-menu" aria-labelledby="detalleDropdown">
+              <li><a class="dropdown-item" href="#">Agregar detalle_venta</a></li>
+              <li><a class="dropdown-item" href="#">Ver detalle_venta</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>

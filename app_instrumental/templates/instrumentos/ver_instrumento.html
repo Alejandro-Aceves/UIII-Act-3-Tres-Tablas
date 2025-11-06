@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>Instrumentos</h3>
+<table class="table table-striped">
+  <thead>
+    <tr>
+      <th>ID</th><th>Nombre</th><th>Marca</th><th>Modelo</th><th>Precio</th><th>Stock</th><th>Categoria</th><th>Fecha</th><th>Acciones</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for inst in instrumentos %}
+    <tr>
+      <td>{{ inst.id_instrumento }}</td>
+      <td>{{ inst.nombre }}</td>
+      <td>{{ inst.marca }}</td>
+      <td>{{ inst.modelo }}</td>
+      <td>{{ inst.precio_venta }}</td>
+      <td>{{ inst.cantidad_stock }}</td>
+      <td>{{ inst.categoria }}</td>
+      <td>{{ inst.fecha_ingreso }}</td>
+      <td>
+        <a class="btn btn-sm btn-info" href="{% url 'actualizar_instrumento' inst.id_instrumento %}">Editar</a>
+        <a class="btn btn-sm btn-danger" href="{% url 'borrar_instrumento' inst.id_instrumento %}">Borrar</a>
+      </td>
+    </tr>
+    {% empty %}
+    <tr><td colspan="9">No hay instrumentos.</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}
